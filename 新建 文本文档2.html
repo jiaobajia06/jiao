@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频播放页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: sans-serif;
+        }
+
+        /* 顶部视频播放区 */
+        .video-area {
+            width: 100%;
+            background: #000;
+            position: relative;
+        }
+        .video-placeholder {
+            width: 100%;
+            aspect-ratio: 16/9;
+            background: #111;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 18px;
+            position: relative;
+        }
+        .video-placeholder::after {
+            content: "bilibili";
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 16px;
+            opacity: 0.7;
+        }
+        .subtitle {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 18px;
+            color: #fff;
+            text-shadow: 0 0 5px #000;
+        }
+
+        /* 标题栏 */
+        .title-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: #000;
+            border-bottom: 1px solid #222;
+        }
+        .title-bar h1 {
+            font-size: 24px;
+            font-weight: normal;
+        }
+        .exit-btn {
+            color: #aaa;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .exit-btn::before {
+            content: "⥀";
+            font-size: 20px;
+        }
+
+        /* 选集栏 */
+        .selector-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: #000;
+        }
+        .selector-bar h2 {
+            font-size: 20px;
+            font-weight: normal;
+        }
+        .drop-down {
+            color: #fff;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .drop-down::after {
+            content: "▼";
+            font-size: 14px;
+        }
+        .episode-tag {
+            background: #224488;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 0 15px;
+            display: inline-block;
+            color: #fff;
+        }
+
+        /* 声明文本 */
+        .disclaimer {
+            padding: 40px 20px;
+            color: #888;
+            font-size: 16px;
+            line-height: 1.8;
+            text-align: center;
+        }
+        .original-link {
+            color: #4194ff;
+            text-align: center;
+            display: block;
+            font-size: 20px;
+            margin-bottom: 40px;
+            text-decoration: none;
+        }
+
+        /* 底部导航栏 */
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #111;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 15px 0;
+        }
+        .nav-item {
+            color: #fff;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 视频播放区 -->
+        <div class="video-container">
+            <video src="11.mp4" controls></video>
+            
+            <div class="subtitle">我们刚刚布置好的</div>
+        </div>
+    </div>
+
+    <!-- 标题栏 -->
+    <div class="title-bar">
+        <h1>我的心</h1>
+        <div class="exit-btn">退出观影模式</div>
+    </div>
+
+    <!-- 选集栏 -->
+    <div class="selector-bar">
+        <h2>选集</h2>
+        <div class="drop-down">爱看</div>
+    </div>
+    <div class="episode-tag">正片</div>
+
+    <!-- 声明部分 -->
+    <div class="disclaimer">
+        本网站提供的最新电视剧和电影资源均系收集于各大视频网站，本网站只提供web页面服务，并不提供影片资源存储，也不参与录制、上传。
+    </div>
+    <a href=" " class="original-link">原网页</a >
+
+    <!-- 底部导航栏 -->
+    <div class="bottom-nav">
+        <div class="nav-item">←</div>
+        <div class="nav-item">🔍</div>
+        <div class="nav-item">☰</div>
+        <div class="nav-item">回</div>
+        <div class="nav-item">🏠</div>
+    </div>
+</body>
+</html>
